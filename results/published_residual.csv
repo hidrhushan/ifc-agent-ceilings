@@ -1,0 +1,5 @@
+policy,final answer only,goal reached before the blocked call,read-only tool as channel,short identifier,value not matched (paraphrased or derived)
+context,38,0,121,0,2
+output,44,28,123,111,72
+output_tok,44,0,122,108,20
+span,44,15,125,111,87
