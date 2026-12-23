@@ -1,10 +1,24 @@
 {
-  "title": "What strict information-flow control costs tool-using LLM agents: code and results",
+  "title": "Provenance monitors for tool-using LLM agents under transformation and laundering attacks: code and results",
   "upload_type": "software",
-  "description": "Code and per-episode results for a study that computes model-free utility ceilings of three information-flow policies on AgentDojo v1.2.1 and applies the policies by deterministic replay to 10,478 published AgentDojo traces of nine models and four defence pipelines.",
-  "creators": [{"name": "Chaudhari, Bhushan S.", "affiliation": "PCET's Pimpri Chinchwad University, Pune, India", "orcid": "0000-0002-9414-3066"}],
+  "description": "Code, tests, logs and per-episode results for a study of provenance monitors for tool-using LLM agents on AgentDojo v1.2.1. Version 2.0.0 adds feasibility intervals (witness lower bounds and validated infeasibility certificates), the transformation-aware provenance monitor TAP with baselines and ablations, replay of 10,478 published AgentDojo traces of 13 agent configurations under 14 monitors, a model-free adaptive attack corpus with held-out encodings, and cross-session laundering experiments. Version 1 code and results are kept in code/ and results/.",
+  "creators": [
+    {
+      "name": "Chaudhari, Bhushan S.",
+      "affiliation": "PCET's Pimpri Chinchwad University, Pune, India",
+      "orcid": "0000-0002-9414-3066"
+    }
+  ],
   "license": "MIT",
-  "keywords": ["prompt injection", "information-flow control", "LLM agents", "AgentDojo", "taint tracking"],
-  "version": "1.0.0",
+  "keywords": [
+    "AgentDojo",
+    "LLM agents",
+    "adaptive attacks",
+    "information-flow control",
+    "prompt injection",
+    "provenance",
+    "taint tracking"
+  ],
+  "version": "2.0.0",
   "access_right": "open"
 }
