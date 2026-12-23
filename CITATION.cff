@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
-title: "What strict information-flow control costs tool-using LLM agents: code and results"
+title: "Provenance monitors for tool-using LLM agents under transformation and laundering attacks: code and results"
 authors:
   - family-names: Chaudhari
     given-names: Bhushan S.
     affiliation: "PCET's Pimpri Chinchwad University, Pune, India"
     orcid: "https://orcid.org/0000-0002-9414-3066"
-version: 1.0.0
+version: 2.0.0
 date-released: 2026-12-22
 license: MIT
 repository-code: "https://github.com/hidrhushan/ifc-agent-ceilings"
